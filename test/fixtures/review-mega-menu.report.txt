@@ -1,0 +1,4 @@
+[review] review-mega-menu.tsx:1 MegaMenu: left in lab with the older MegaMenu parts in this file (https://github.com/jpmorganchase/salt-ds/blob/%40salt-ds/lab%401.0.0-alpha.110/packages/lab/CHANGELOG.md#L364)
+[review] review-mega-menu.tsx:1 MegaMenuHeader: pre-alpha.96 MegaMenu: items now go in MegaMenuList, groups in MegaMenuContent, and parts were renamed (https://github.com/jpmorganchase/salt-ds/blob/%40salt-ds/lab%401.0.0-alpha.110/packages/lab/CHANGELOG.md#L391)
+[review] review-mega-menu.tsx:1 MegaMenuItem: pre-alpha.96 MegaMenu: items now go in MegaMenuList, groups in MegaMenuContent, and parts were renamed (https://github.com/jpmorganchase/salt-ds/blob/%40salt-ds/lab%401.0.0-alpha.110/packages/lab/CHANGELOG.md#L391)
+[review] review-mega-menu.tsx:1 MegaMenuPanel: left in lab with the older MegaMenu parts in this file (https://github.com/jpmorganchase/salt-ds/blob/%40salt-ds/lab%401.0.0-alpha.110/packages/lab/CHANGELOG.md#L364)

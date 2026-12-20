@@ -1,0 +1,1 @@
+[alias] reexport-keeps-name.tsx:1 TabsNext -> Tabs from @salt-ds/core, imported as TabsNext because TabsNext is re-exported

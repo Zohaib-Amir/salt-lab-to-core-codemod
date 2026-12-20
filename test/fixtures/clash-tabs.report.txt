@@ -1,0 +1,1 @@
+[alias] clash-tabs.tsx:1 TabsNext -> Tabs from @salt-ds/core, imported as TabsNext because Tabs is already used here

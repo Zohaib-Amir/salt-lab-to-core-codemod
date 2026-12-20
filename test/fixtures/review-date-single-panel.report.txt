@@ -1,0 +1,1 @@
+[review] review-date-single-panel.tsx:1 DatePickerSinglePanel: removed; use DatePickerSingleGridPanel from @salt-ds/date-components and check its props (https://github.com/jpmorganchase/salt-ds/blob/%40salt-ds/lab%401.0.0-alpha.110/packages/lab/CHANGELOG.md#L724)

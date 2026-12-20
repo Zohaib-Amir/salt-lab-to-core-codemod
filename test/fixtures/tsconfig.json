@@ -1,0 +1,5 @@
+{
+  "extends": "../../sample-app/tsconfig.json",
+  "include": ["*.output.tsx"],
+  "exclude": ["review-*"]
+}

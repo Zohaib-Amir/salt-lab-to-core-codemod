@@ -1,0 +1,2 @@
+[alias] clash-toolbar.tsx:1 ToolbarNext -> Toolbar from @salt-ds/core, imported as ToolbarNext because Toolbar is already used here
+[alias] clash-toolbar.tsx:1 TooltrayNext -> Tooltray from @salt-ds/core, imported as TooltrayNext because Tooltray is already used here

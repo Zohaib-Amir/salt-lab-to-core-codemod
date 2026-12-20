@@ -1,0 +1,28 @@
+{
+  "name": "salt-lab-to-core-codemod",
+  "version": "0.1.0",
+  "private": true,
+  "description": "jscodeshift transform that moves imports of Salt components promoted from lab to core",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.js",
+    "test": "node --test test/*.test.js",
+    "mapping": "node scripts/mapping-md.js"
+  },
+  "dependencies": {
+    "@salt-ds/core": "1.77.0",
+    "@salt-ds/date-components": "1.1.5",
+    "@salt-ds/lab": "1.0.0-alpha.110",
+    "diff": "9.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "jscodeshift": "17.4.1",
+    "typescript": "7.1.2"
+  }
+}

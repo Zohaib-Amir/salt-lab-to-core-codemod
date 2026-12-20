@@ -1,0 +1,3 @@
+[review] review-mega-menu-section.tsx:1 MegaMenu: left in lab with the older MegaMenu parts in this file (https://github.com/jpmorganchase/salt-ds/blob/%40salt-ds/lab%401.0.0-alpha.110/packages/lab/CHANGELOG.md#L364)
+[review] review-mega-menu-section.tsx:1 MegaMenuItemContent: pre-alpha.95 MegaMenu: MegaMenuSection became MegaMenuGroups and MegaMenuItemContent was removed (https://github.com/jpmorganchase/salt-ds/blob/%40salt-ds/lab%401.0.0-alpha.110/packages/lab/CHANGELOG.md#L438)
+[review] review-mega-menu-section.tsx:1 MegaMenuSection: pre-alpha.95 MegaMenu: MegaMenuSection became MegaMenuGroups and MegaMenuItemContent was removed (https://github.com/jpmorganchase/salt-ds/blob/%40salt-ds/lab%401.0.0-alpha.110/packages/lab/CHANGELOG.md#L438)
